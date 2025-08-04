@@ -1,0 +1,16 @@
+@extends('layouts.app')
+@section('title',"Profile Edit")
+@section('content')
+<div class="tw-py-12">
+    <div class="tw-max-w-full tw-mx-auto sm:tw-px-6 lg:tw-px-8 tw-space-y-6">
+        <div class="tw-p-4 sm:tw-p-8 tw-bg-white dark:tw-bg-gray-800 tw-shadow sm:tw-rounded-lg">
+            <div class="tw-max-w-xl">
+                @include('profile.partials.update-profile-information-form')
+            </div>
+        </div>
+
+
+    </div>
+</div>
+@endsection
+
